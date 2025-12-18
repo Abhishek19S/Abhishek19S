@@ -1,7 +1,7 @@
 <h1 align="center"> Hi! I am Abhishek shaji 👋🏻</h1> 
 
 <h1 align="center"> 
- <a href="https://www.github.com/Gauravgp14" target="_blank" rel="noreferrer"><img
+ <a href="https://www.github.com/Abhishek19S" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/github/followers/Gauravgp14?logo=github&style=for-the-badge&color=64748b&labelColor=000000" /></a>
 <div align="center">
 
@@ -29,7 +29,7 @@ src="https://img.shields.io/github/followers/Gauravgp14?logo=github&style=for-th
 ### About
 
 * 👀 I’m interested in *AI | Data Science | Machine Learning | Deep Learning*
-* 💼 I’m currently working :- 
+* 💼 I’m currently working :- Generative AI
 * 💞️ I’m looking to collaborate on projects.
 * ✉️  You can contact me at *[abhishekshaji1999@gmail.com](mailto:abhishekshaji1999@gmail.com)*
  
